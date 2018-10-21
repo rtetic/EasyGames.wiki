@@ -10,6 +10,7 @@ Beschreibung des Spiels: Ein Windows-Spiel, wo Jon Schnee hinter der weißen Mau
 * Inventar
 * Waffe (ein Schwert für Jon)
 * Nahrung (Äpfel, Pilze, Brot..)
+* Lebensanzeige, Hungeranzeige
 * Endbildschirm
 * Musik
 * Sound
