@@ -1,5 +1,5 @@
 Beschreibung des Spiels: 
-Ein Browser-spiel wo Jon Schnee von den weißen Wanderern hinter der Mauer weg rennt. Von Level zu Level kommen immer mehr Hindernisse und Feinde. Ziel ist es zum Tor der Nachtwache anzukommen. 
+Ein Browser-spiel wo Jon Schnee von den weißen Wanderern hinter der Mauer weg rennt. Von Level zu Level kommen immer mehr Hindernisse und Feinde. Ziel ist es zum Tor der Nachtwache zu gelangen. 
 
 Anforderungen:
 -	Ladebildschirm
