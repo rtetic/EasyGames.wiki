@@ -35,4 +35,4 @@ Beschreibung des Spiels: Ein Windows-Spiel, wo Jon Schnee hinter der weißen Mau
 * Inventarskripte
 
 _Advanced:
-NPC's, Währung (Gold, zum Handeln), Städte?, weitere Waffen, Rüstungen, Crafting, zerstörbare Umwelt_
+NPC's, Währung (Gold, zum Handeln), Städte?, weitere Waffen, Rüstungen, Crafting, zerstörbare Umwelt, Tag-/ Nachtzyklus_
