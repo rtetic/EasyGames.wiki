@@ -1,0 +1,10 @@
+- Nachforschungen (da die weißen Wanderer die Mauer durchbrochen haben) Jon Schnee
+- Jon Schnee verliert seine Gefährten
+- Jon Schnee fällt in den Fluss
+- Jon Schnee wird plötzlich von weißen Wanderern verfolgt
+- Jon Schnee rennt und versucht den Ort zu finden, wo der Rest der Nachtwache sich in der Nähe der Mauer versteckt
+- Jon Schnee rennt und rennt und kämpft auch gegen die weißen Wanderer 
+- auf dem Weg liegen Hindernisse
+- am Ende eines Levels gibt es zwei Wege, für einen der beiden muss man sich entscheiden
+- Finale: Jon Schnee kämpft gegen den Eisdrachen in der Nähe der Mauer
+- Wenn der Eisdrache besiegt wird, hat man das Spiel gewonnen
