@@ -1,7 +1,7 @@
 Funktionalitäten:
 - Hindernissen ausweichen
 - Rennen, Anhalten, Links/Rechts drehen
-- 3. Level: Drache fliegt und Kamera zieht mit
+- Im 3. Level: Drache fliegt und Kamera zieht mit
 - Waffe: Schwert in der Hand von Jon Schnee
 
 Punkte sammeln:
