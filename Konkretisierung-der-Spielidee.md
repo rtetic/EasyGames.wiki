@@ -7,7 +7,7 @@ Funktionalitäten:
 Punkte sammeln:
 - High Score System
 - Punkte können gesammelt werden mit Vulkanglas
-- Punkte werden gesammelt, indem Jon Schnee über das Vulkanglas läuft
+- Punkte werden gesammelt, indem Jon Schnee über das Drachenglas läuft
 - Zombies gehen durch Hindernisse
 
 Zombies:
